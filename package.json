@@ -1,0 +1,39 @@
+{
+  "name": "phone27",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "preview": "opennextjs-cloudflare build && wrangler pages dev",
+    "deploy": "opennextjs-cloudflare build && wrangler pages deploy",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv src/env.d.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate:local": "wrangler d1 migrations apply phone27-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply phone27-db --remote",
+    "db:seed:local": "wrangler d1 execute phone27-db --local --file=migrations/seed.sql",
+    "db:seed:remote": "wrangler d1 execute phone27-db --remote --file=migrations/seed.sql",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "@opennextjs/cloudflare": "^1.0.0-beta.12",
+    "drizzle-orm": "^0.44.1",
+    "jose": "^5.9.6",
+    "next": "^15.3.2",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250525.0",
+    "@tailwindcss/postcss": "^4.1.8",
+    "@types/node": "^22.15.21",
+    "@types/react": "^19.1.5",
+    "@types/react-dom": "^19.1.5",
+    "drizzle-kit": "^0.31.1",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3",
+    "wrangler": "^4.14.4"
+  }
+}

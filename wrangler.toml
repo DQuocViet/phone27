@@ -1,0 +1,21 @@
+name = "phone27"
+main = ".open-next/worker.js"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "phone27-db"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "phone27-images"
+
+[vars]
+JWT_SECRET = "change-me-in-cloudflare-dashboard"
+R2_PUBLIC_URL = "https://YOUR_R2_PUBLIC_URL"
