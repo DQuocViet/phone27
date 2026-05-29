@@ -45,6 +45,15 @@ export default function ContactSection() {
               >
                 💬 Chat Zalo
               </a>
+              <a
+                href="https://www.facebook.com/quy.trong.0803"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-ghost"
+                style={{ flex: 1, justifyContent: "center", minWidth: "140px" }}
+              >
+                📘 Facebook
+              </a>
             </div>
 
             {/* Highlight box */}

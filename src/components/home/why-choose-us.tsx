@@ -1,6 +1,6 @@
 export default function WhyChooseUs() {
   const reasons = [
-    { icon: "🏆", title: "Uy tín 5+ năm kinh nghiệm", desc: "Hơn 5 năm hoạt động trong lĩnh vực mua bán, sửa chữa điện thoại tại TP.HCM" },
+    { icon: "🏆", title: "Uy tín, chất lượng, tận tâm", desc: "Phone27 cam kết mang đến dịch vụ uy tín, sản phẩm chất lượng và hỗ trợ tận tâm nhất" },
     { icon: "✅", title: "Sản phẩm chính hãng", desc: "Tất cả sản phẩm đều có nguồn gốc rõ ràng, được kiểm tra kỹ trước khi bán" },
     { icon: "🛡️", title: "Bảo hành uy tín, hỗ trợ hết mình", desc: "Cam kết bảo hành theo đúng thỏa thuận, hỗ trợ 24/7 mọi vấn đề phát sinh" },
     { icon: "💲", title: "Giá cạnh tranh, không chặt chém", desc: "Giá niêm yết rõ ràng, minh bạch. Cam kết giá tốt nhất thị trường" },

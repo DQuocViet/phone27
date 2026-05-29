@@ -9,11 +9,12 @@ async function getFeaturedProducts() {
   try {
     const { env } = getCloudflareContext();
     const result = await env.DB.prepare(`
-      SELECT p.*, pi.image_url as first_image
+      SELECT p.*, (
+        SELECT image_url FROM product_images
+        WHERE product_id = p.id
+        ORDER BY sort_order ASC LIMIT 1
+      ) as first_image
       FROM products p
-      LEFT JOIN product_images pi ON pi.product_id = p.id AND pi.sort_order = (
-        SELECT MIN(sort_order) FROM product_images WHERE product_id = p.id
-      )
       WHERE p.status = 'active' AND p.deleted_at IS NULL AND p.is_featured = 1
       ORDER BY p.is_hot DESC, p.created_at DESC
       LIMIT 8

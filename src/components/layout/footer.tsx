@@ -52,25 +52,24 @@ export default function Footer() {
             Uy tín tạo nên thương hiệu. Chuyên mua bán, sửa chữa và trao đổi
             điện thoại chính hãng tại TP. HCM.
           </p>
-          <a
-            href="https://zalo.me/0342220901"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "0.4rem",
-              background: "#0068ff",
-              color: "white",
-              padding: "0.5rem 1rem",
-              borderRadius: "8px",
-              textDecoration: "none",
-              fontSize: "0.875rem",
-              fontWeight: 700,
-            }}
-          >
-            💬 Chat Zalo
-          </a>
+          <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
+            <a
+              href="https://zalo.me/0342220901"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem", background: "#0068ff", color: "white", padding: "0.5rem 1rem", borderRadius: "8px", textDecoration: "none", fontSize: "0.875rem", fontWeight: 700 }}
+            >
+              💬 Zalo
+            </a>
+            <a
+              href="https://www.facebook.com/quy.trong.0803"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem", background: "#1877f2", color: "white", padding: "0.5rem 1rem", borderRadius: "8px", textDecoration: "none", fontSize: "0.875rem", fontWeight: 700 }}
+            >
+              📘 Facebook
+            </a>
+          </div>
         </div>
 
         {/* Products & Services */}

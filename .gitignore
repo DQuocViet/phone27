@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# production
+build/
+dist/
+
+# env files
+.env
+.env.*
+.dev.vars
+
+# cloudflare
+.wrangler/
+
+# typescript
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# debug
+npm-debug.log*
+
+# misc
+.DS_Store
+*.pem
+
+# plans & docs (local only)
+plans/

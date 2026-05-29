@@ -51,6 +51,9 @@ export default function HeroSection() {
               <a href="https://zalo.me/0342220901" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{ fontSize: "1rem" }}>
                 💬 Chat Zalo
               </a>
+              <a href="https://www.facebook.com/quy.trong.0803" target="_blank" rel="noopener noreferrer" style={{ fontSize: "1rem", background: "#1877f2", color: "white", fontWeight: 700, padding: "0.75rem 1.5rem", borderRadius: "8px", display: "inline-flex", alignItems: "center", gap: "0.5rem", textDecoration: "none", transition: "all 0.2s" }}>
+                📘 Facebook
+              </a>
               <a href="tel:0342220901" className="btn-ghost" style={{ fontSize: "1rem" }}>
                 📞 034.222.0901
               </a>
@@ -60,7 +63,6 @@ export default function HeroSection() {
             <div style={{ display: "flex", gap: "2rem" }}>
               {[
                 { num: "500+", label: "Khách hài lòng" },
-                { num: "5+", label: "Năm kinh nghiệm" },
                 { num: "100%", label: "Bảo hành uy tín" },
               ].map(stat => (
                 <div key={stat.label}>

@@ -203,3 +203,4 @@ Tìm và thay thế trong codebase:
 - **PBKDF2 password**: Edge-compatible, không dùng bcrypt
 - **Mobile-first**: Bottom bar cố định (Gọi/Zalo/Giỏ hàng)
 - **Image R2**: Không lưu local, upload lên Cloudflare R2
+# phone27

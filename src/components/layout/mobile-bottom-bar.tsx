@@ -45,23 +45,20 @@ export default function MobileBottomBar() {
         href="https://zalo.me/0342220901"
         target="_blank"
         rel="noopener noreferrer"
-        style={{
-          flex: 1,
-          display: "flex",
-          flexDirection: "column",
-          alignItems: "center",
-          justifyContent: "center",
-          textDecoration: "none",
-          color: "#0068ff",
-          fontSize: "0.7rem",
-          fontWeight: 700,
-          gap: "2px",
-          borderLeft: "1px solid #2a2a2a",
-          borderRight: "1px solid #2a2a2a",
-        }}
+        style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textDecoration: "none", color: "#0068ff", fontSize: "0.65rem", fontWeight: 700, gap: "2px", borderLeft: "1px solid #2a2a2a" }}
       >
-        <span style={{ fontSize: "1.2rem" }}>💬</span>
+        <span style={{ fontSize: "1.1rem" }}>💬</span>
         <span>Zalo</span>
+      </a>
+
+      <a
+        href="https://www.facebook.com/quy.trong.0803"
+        target="_blank"
+        rel="noopener noreferrer"
+        style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textDecoration: "none", color: "#1877f2", fontSize: "0.65rem", fontWeight: 700, gap: "2px", borderLeft: "1px solid #2a2a2a", borderRight: "1px solid #2a2a2a" }}
+      >
+        <span style={{ fontSize: "1.1rem" }}>📘</span>
+        <span>Facebook</span>
       </a>
 
       <Link
